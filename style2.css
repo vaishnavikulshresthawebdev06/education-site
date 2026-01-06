@@ -1,0 +1,261 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.navbar {
+    background: #041E57;
+    padding: 8px 0;
+}
+
+.navbar .navbar-nav a {
+    text-decoration: none;
+    color: white;
+    padding: 3px 5px;
+    font-size: 10px;
+    font-weight: 500;
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.navbar-nav .nav a {
+    border: none;
+}
+
+.navbar-nav .icon i {
+    border: 1px solid white;
+    font-size: 13px;
+    width: 30px;
+    height: 30px;
+    margin: 0 3px;
+    border-radius: 7px;
+    /* background: red; */
+    justify-content: center;
+    align-items: center;
+    display: inline-flex;
+
+}
+
+.content {
+    background: #DB2321;
+    padding: 13px 0;
+}
+
+.content .collapse a {
+    text-decoration: none;
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.content .collapse a:hover {
+    color: #041E57;
+    border-bottom: 2px solid #041E57;
+    transition: all 300ms ease;
+}
+
+.aboutUs .link .btn a {
+    background: #DB2321;
+    padding: 15px 25px;
+    border-radius: 25px;
+    color: white;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.linkTag a {
+    text-decoration: none;
+    font-size: 15px;
+    color: black;
+}
+
+.linkTag a:hover {
+    color: #41499C;
+}
+
+.contentwrapper .imgwrapper img {
+    border: 10px solid navy;
+    border-image: linear-gradient(50deg, #041E57, #2C8ECD) 1;
+}
+
+.contentwrapper .about p {
+    color: #041E57;
+    font-weight: bold;
+    font-size: 27px;
+}
+
+.contentwrapper .about .imgContent ul li {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.contentwrapper .about .imgContent ul li i {
+    font-size: 13px;
+    margin-bottom: 5px;
+    background: #DB2321;
+    color: white;
+    height: 25px;
+    width: 25px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.category .boxWrapper h6 {
+    color: #041E57;
+    font-size: 14px;
+}
+
+.category .boxWrapper p {
+    font-size: 13px;
+}
+
+.category .boxWrapper a {
+    text-decoration: none;
+}
+
+.category .boxWrapper a:hover {
+    background-color: #D5E9F5;
+    padding: 5px 10px;
+}
+
+.course {
+    background: linear-gradient(100deg, #C52226, #261F4E);
+    padding: 40px 0;
+}
+
+.course .educateContent h6 {
+    font-size: 15px;
+}
+
+.course .educateContent img {
+    width: 50px;
+    border: 1px solid white;
+    padding: 10px;
+    transition: transform 0.5s ease;
+}
+
+.course .educateContent img:hover {
+    transform: scale(1.2);
+}
+
+.testimonial {
+    background-image: url(images/testimonial-bg.jpg);
+    position: relative;
+    height: 400px;
+    width: 100%;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    margin-bottom: 200px;
+
+}
+
+.testimonial::before {
+    content: "";
+    position: absolute;
+    background: rgba(0, 0, 0, 0.39);
+    width: 100%;
+    height: 100%;
+    z-index: 1;
+}
+
+.testimonial .element {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height: 400px;
+    color: white;
+    position: relative;
+    z-index: 10;
+}
+
+.member .memberWrapper .membercontent {
+    background: linear-gradient(100deg, #C52226, #261F4E);
+    font-size: 10px;
+    padding: 10px 25px;
+    color: white;
+}
+
+.member .memberWrapper .membercontent:hover {
+    background: linear-gradient(100deg, #261F4E, #C52226);
+}
+
+.footerWrapper {
+    background: #DB2321;
+    padding: 30px;
+    color: white;
+}
+
+.footerWrapper .icons ul {
+    display: flex;
+    background: black;
+
+}
+
+.footerWrapper .footercontent ul li,
+.footerWrapper .footercontent ul li a {
+    list-style: none;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+.footerWrapper .footercontent h5 {
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.blueFooter {
+    background: #041E57;
+    text-align: center;
+}
+
+.blueFooter .blueContent h6,
+.blueFooter .blueContent span {
+    font-size: 11px;
+    color: white;
+    padding: 20px;
+}
+
+.innerBanner {
+    background-image: url(images/inner-banner.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    /* width:100%; */
+    height:400px;
+}
+
+.innerBanner .innerWrapper{
+    background-color:rgba(0, 0, 0, 0.637);
+    height:400px;
+}
+
+.innerBanner .innerWrapper .innerContent{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align:center;
+    height:400px;
+}
+
+.innerBanner .innerWrapper .innerContent ul{
+    list-style: none;
+    padding-left:0;
+}
+
+.aboutTestimonial .aboutImage img{
+    /* position: absolute; */
+    width:400px;
+    border-top: 10px solid #4d7ada;
+    border-left: 10px solid #4d7ada;
+    border-bottom: 10px solid rgb(9, 58, 131);
+    border-right: 10px solid rgb(9, 58, 131);
+} 
+
